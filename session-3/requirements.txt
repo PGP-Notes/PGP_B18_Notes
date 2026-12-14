@@ -1,0 +1,6 @@
+langgraph
+langchain-core
+langchain-openrouter==0.3.0
+langgraph-checkpoint-sqlite
+python-dotenv
+pytest
